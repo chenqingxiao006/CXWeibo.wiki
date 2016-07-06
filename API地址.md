@@ -1,0 +1,1 @@
+http://open.weibo.com/wiki/%E5%BE%AE%E5%8D%9AAPI
